@@ -1,5 +1,7 @@
 # Creative standard (read before planning or making anything)
 
+> **Owner rule (2026-12-13), overrides everything below:** only make videos that follow an approved formula in `research/viral-formulas-2026-12-13.md`, each backed by a viral reference reel. Research = study reels that actually went viral in this niche (frame by frame), not blog lists. The AI-clip and slideshow videos of Nov 2026 underperformed and are retired.
+
 The first two posts (W47 slideshows) were rejected by the owner as generic. This is the bar now.
 
 ## The four tests. A post that fails any one is not made.
