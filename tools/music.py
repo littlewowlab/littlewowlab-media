@@ -1,64 +1,122 @@
-"""Generate the brand music bed (original, synthesized). Usage: python3 tools/music.py brand/audio/bed2.wav
-Upbeat ukulele strum + glockenspiel melody + bass + claps/shaker, 116 bpm, C major, 8 bars (loops cleanly)."""
-import numpy as np, sys, wave
-SR = 44100; BPM = 116; BEAT = 60 / BPM; BARS = 8; N = int(SR * BEAT * 4 * BARS)
-rng = np.random.default_rng(7)
-def hz(m): return 440 * 2 ** ((m - 69) / 12)
-def put(buf, sig, t, gain=1.0, pan=0.0):
-    i = int(t * SR) % N; n = len(sig); l = gain * (1 - max(pan, 0)); r = gain * (1 + min(pan, 0))
-    idx = (i + np.arange(n)) % N
-    np.add.at(buf[0], idx, sig * l); np.add.at(buf[1], idx, sig * r)
-def pluck(m, dur=1.2, bright=0.5):  # Karplus-Strong nylon string
-    f = hz(m); p = int(SR / f); n = int(SR * dur); x = rng.uniform(-1, 1, p)
-    k = np.ones(3) / 3; x = np.convolve(x, k, 'same') * (1 - bright) + x * bright
-    out = np.empty(n); bufk = x.copy(); j = 0
-    for i in range(n):
-        out[i] = bufk[j]; nx = bufk[(j + 1) % p]; bufk[j] = 0.996 * 0.5 * (bufk[j] + nx); j = (j + 1) % p
-    return out * np.exp(-np.arange(n) / (SR * dur * 0.6))
-def glock(m, dur=0.9):
-    t = np.arange(int(SR * dur)) / SR; f = hz(m)
-    s = np.sin(2*np.pi*f*t) + 0.45*np.sin(2*np.pi*2.76*f*t)*np.exp(-t*9) + 0.2*np.sin(2*np.pi*5.4*f*t)*np.exp(-t*16)
-    return s * np.exp(-t * 5.5) * np.minimum(t * 400, 1)
-def bass(m, dur):
-    t = np.arange(int(SR * dur)) / SR; f = hz(m)
-    s = np.sin(2*np.pi*f*t) + 0.35*np.sin(2*np.pi*2*f*t) + 0.12*np.sin(2*np.pi*3*f*t)
-    return s * np.exp(-t * 3.2) * np.minimum(t * 200, 1)
-def kick():
-    t = np.arange(int(SR * 0.28)) / SR; f = 110 * np.exp(-t * 22) + 48
-    return np.sin(2*np.pi*np.cumsum(f)/SR) * np.exp(-t * 13)
-def clap():
-    n = int(SR * 0.16); t = np.arange(n) / SR; x = rng.normal(0, 1, n)
-    x = np.convolve(x, np.r_[1, -0.92], 'same'); env = sum(np.exp(-np.maximum(t - d, 0) * 55) * (t >= d) for d in (0, 0.011, 0.023))
-    return x * env * 0.35
-def shaker(a=1.0):
-    n = int(SR * 0.07); t = np.arange(n) / SR; x = np.diff(rng.normal(0, 1, n + 1))
-    return x * np.exp(-t * 60) * 0.22 * a
-buf = np.zeros((2, N))
-CH = [(48, [60, 64, 67, 72]), (55, [59, 62, 67, 71]), (57, [60, 64, 69, 72]), (53, [60, 65, 69, 72])]  # C G Am F
-MEL = [  # (beat offset in bar, midi) x 8 bars, a bouncy hook that resolves
- [(0,76),(0.5,79),(1,84),(2,79),(2.5,76),(3,79)], [(0,74),(0.5,79),(1,83),(2,79),(3,74),(3.5,76)],
- [(0,76),(0.5,81),(1,84),(2,81),(2.5,76),(3,72)], [(0,77),(1,81),(1.5,84),(2,81),(3,79),(3.5,77)],
- [(0,76),(0.5,79),(1,84),(1.5,88),(2,84),(3,79)], [(0,74),(0.5,79),(1,83),(1.5,86),(2,83),(3,79)],
- [(0,76),(0.5,81),(1,84),(2,88),(2.5,84),(3,81)], [(0,77),(0.5,81),(1,84),(1.5,83),(2,84),(3,79),(3.5,74)]]
-STRUM = [(0, 1, 1.0), (1, 1, 0.8), (1.5, -1, 0.55), (2.5, -1, 0.6), (3, 1, 0.8), (3.5, -1, 0.5)]  # d d u u d u
-for bar in range(BARS):
-    root, notes = CH[bar % 4]; t0 = bar * 4 * BEAT
-    for b, d, a in STRUM:
-        order = notes if d > 0 else notes[::-1]
-        for k, m in enumerate(order):
-            put(buf, pluck(m, 0.9, 0.55), t0 + b * BEAT + k * 0.012, 0.16 * a, pan=-0.25)
-    for b in (0, 2): put(buf, bass(root - 12, BEAT * 1.6), t0 + b * BEAT, 0.42)
-    put(buf, bass(root - 5, BEAT * 0.8), t0 + 3.5 * BEAT, 0.3)
-    for b in (0, 2): put(buf, kick(), t0 + b * BEAT, 0.5)
-    for b in (1, 3): put(buf, clap(), t0 + b * BEAT, 0.5, pan=0.1)
-    if bar % 4 == 3: put(buf, clap(), t0 + 3.5 * BEAT, 0.4, pan=-0.2)
-    for e in range(8): put(buf, shaker(1.0 if e % 2 else 0.6), t0 + e * 0.5 * BEAT + (0.012 if e % 2 else 0), 1.0, pan=0.35)
-    for b, m in MEL[bar]: put(buf, glock(m), t0 + b * BEAT, 0.2, pan=0.2)
-# light stereo room: a few feedback-free early reflections (wraps, so the loop stays seamless)
-wet = np.zeros_like(buf)
-for d, g, sw in ((0.031, 0.22, 0), (0.047, 0.18, 1), (0.071, 0.13, 0), (0.113, 0.09, 1)):
-    s = np.roll(buf, int(d * SR), axis=1) * g; wet += s[::-1] if sw else s
-mix = buf + wet; mix = np.tanh(mix * 1.15); mix /= np.abs(mix).max() / 0.89
-with wave.open(sys.argv[1], 'wb') as w:
-    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix.T * 32767).astype('<i2').tobytes())
-print(sys.argv[1], round(N / SR, 2), 's')
+#!/usr/bin/env python3
+"""Bake a licensed music track into a video, synced so a strong beat / section
+change lands exactly on the reveal and beats land on the cuts.
+
+usage: python3 tools/music.py VIDEO TRACK OUT --reveal 7.92 [--cuts 5.0,7.92]
+                              [--orig-db -12] [--offset SECONDS]
+
+- Only use tracks listed in music/LIBRARY.md (licensed for any video, no
+  attribution). The mp3 files themselves are NOT kept in this public repo.
+- Picks the track offset automatically (prints the top candidates); --offset
+  forces one. Original clip audio (paper sounds) stays underneath at --orig-db.
+- Output is loudness-normalised to -14 LUFS (social standard), AAC 192k.
+"""
+import argparse, subprocess, json, sys
+import numpy as np
+import librosa
+
+
+def dur(path):
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                   "-of", "csv=p=0", path])
+    return float(out)
+
+
+def analyse(track):
+    y, sr = librosa.load(track, sr=22050, mono=True)
+    hop = 512
+    onset = librosa.onset.onset_strength(y=y, sr=sr, hop_length=hop)
+    tempo, beats = librosa.beat.beat_track(onset_envelope=onset, sr=sr, hop_length=hop)
+    bt = librosa.frames_to_time(beats, sr=sr, hop_length=hop)
+    rms = librosa.feature.rms(y=y, hop_length=hop)[0]
+    rt = librosa.frames_to_time(np.arange(len(rms)), sr=sr, hop_length=hop)
+    return dict(y=y, sr=sr, beats=bt, rms=rms, rt=rt, onset=onset,
+                tempo=float(np.atleast_1d(tempo)[0]), length=len(y) / sr)
+
+
+def mean_rms(a, t0, t1):
+    m = (a["rt"] >= t0) & (a["rt"] < t1)
+    return float(a["rms"][m].mean()) if m.any() else 0.0
+
+
+def onset_at(a, t):
+    i = int(round(t * a["sr"] / 512))
+    lo, hi = max(0, i - 2), min(len(a["onset"]), i + 3)
+    return float(a["onset"][lo:hi].max()) if hi > lo else 0.0
+
+
+def choose(a, vlen, reveal, cuts):
+    beats = a["beats"]
+    peak = float(np.percentile(a["rms"], 95)) or 1.0
+    onmax = float(np.percentile(a["onset"], 99)) or 1.0
+    cands = []
+    for b in beats:
+        off = b - reveal
+        if off < 0 or off + vlen > a["length"] - 0.5:
+            continue
+        jump = (mean_rms(a, b, b + 1.5) - mean_rms(a, b - 1.5, b)) / peak  # section change at reveal
+        jump = 1.5 * jump if jump > 0 else jump
+        hit = onset_at(a, b) / onmax                                        # punchy hit at reveal
+        start_level = mean_rms(a, off, off + 1.5) / peak                   # no quiet intro
+        body = mean_rms(a, off, off + vlen) / peak
+        cut_ok = 0.0
+        for c in cuts:
+            d = np.min(np.abs(beats - (off + c)))
+            cut_ok += 1.0 if d < 0.06 else (0.5 if d < 0.12 else 0.0)
+        score = 3.0 * jump + 0.6 * hit + 0.4 * min(start_level, 1) + 0.3 * body + 0.4 * cut_ok
+        if start_level < 0.25:
+            score -= 1.0
+        gap = min(mean_rms(a, t, t + 1.0) for t in np.arange(off, off + vlen - 1.0, 0.25)) / peak
+        if gap < 0.12:                                                      # dead air inside the video
+            score -= 1.5 * (0.12 - gap) / 0.12 + 0.5
+        cands.append((score, off, dict(jump=round(jump, 2), hit=round(hit, 2),
+                                       start=round(start_level, 2), cuts=cut_ok)))
+    cands.sort(key=lambda x: -x[0])
+    return cands
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("video"); p.add_argument("track"); p.add_argument("out")
+    p.add_argument("--reveal", type=float, required=True)
+    p.add_argument("--cuts", default="")
+    p.add_argument("--orig-db", type=float, default=-12.0)
+    p.add_argument("--offset", type=float)
+    p.add_argument("--fade-out", type=float, default=0.8)
+    args = p.parse_args()
+
+    vlen = dur(args.video)
+    cuts = [float(c) for c in args.cuts.split(",") if c.strip()]
+    a = analyse(args.track)
+    print(f"track tempo ~{a['tempo']:.0f} bpm, {a['length']:.0f}s; video {vlen:.2f}s, reveal {args.reveal}s")
+    if args.offset is None:
+        cands = choose(a, vlen, args.reveal, cuts)
+        if not cands:
+            sys.exit("no usable offset in this track")
+        for s, o, info in cands[:5]:
+            print(f"  offset {o:7.2f}s  score {s:5.2f}  {info}")
+        off = cands[0][1]
+    else:
+        off = args.offset
+    print(f"using offset {off:.2f}s (music beat at {off + args.reveal:.2f}s lands on reveal)")
+
+    has_audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries",
+                                "stream=index", "-of", "csv=p=0", args.video],
+                               capture_output=True, text=True).stdout.strip() != ""
+    fo = max(0.0, vlen - args.fade_out)
+    music = (f"[1:a]atrim={off:.3f}:{off + vlen:.3f},asetpts=PTS-STARTPTS,"
+             f"afade=t=in:st=0:d=0.08,afade=t=out:st={fo:.2f}:d={args.fade_out}[m]")
+    if has_audio:
+        fc = (music + f";[0:a]volume={args.orig_db}dB[o];[m][o]amix=inputs=2:duration=first:normalize=0,"
+              "loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    else:
+        fc = music + ";[m]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", args.video, "-i", args.track, "-filter_complex", fc,
+           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+           "-t", f"{vlen:.3f}", "-movflags", "+faststart", args.out]
+    subprocess.check_call(cmd)
+    print(json.dumps({"out": args.out, "offset": round(off, 3), "track": args.track}))
+
+
+if __name__ == "__main__":
+    main()
