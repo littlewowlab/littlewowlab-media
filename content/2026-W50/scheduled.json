@@ -20,12 +20,19 @@
   },
   {
    "id": "v6-santa-bookmark",
-   "status": "scheduled",
+   "status": "published",
    "metricool_id": 467806095,
    "uuid": "1933904059544781522",
    "date": "2026-12-14T16:45:00+02:00",
    "instagram_audio": "Jingle Bells - Brent Bourgeois (IG catalog)",
-   "note": "Payhip file replaced 2026-12-14 with 77-page version incl. Holiday Chompers bonus"
+   "note": "Payhip file replaced 2026-12-14 with 77-page version incl. Holiday Chompers bonus",
+   "urls": {
+    "instagram": "https://www.instagram.com/reel/Dg7s2OCqWS_/",
+    "facebook": "https://facebook.com/reel/2105001063468014",
+    "tiktok": "https://www.tiktok.com/@littlewowlab/video/7719171325444558087",
+    "youtube": "https://www.youtube.com/shorts/kL2AjMgzTRc",
+    "pinterest": "https://www.pinterest.es/pin/249457266855834460"
+   }
   }
  ]
 }
