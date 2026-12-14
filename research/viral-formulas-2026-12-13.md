@@ -31,3 +31,9 @@ Our projects: Fortune Teller, Bookmarks, Paper Helicopters, Rainbow Butterflies,
 
 ## Production rule
 These only work as one continuous real-hands make. AI clips (8 s, objects change between shots) cannot carry a 13-28 s continuous tutorial. Shoot real footage on a phone (overhead, daylight, plain dark mat or wooden table), or do not make the video.
+
+**Update 2026-12-13/14 (owner has no time to film):** Gemini video + "Continue the same video" in the same chat gives a ~20 s continuous, consistent scene; cut out glitches and speed it up (see DAILY.md step 3). This is the approved way to make A/B/C videos.
+
+## Carousels and pins (until the Scout adds viral references for them)
+- Carousel: "Save this" full tutorial (CREATIVE.md): finished craft + hook, every step, CTA.
+- Pin: tall 2:3, finished craft photo, "FREE PRINTABLE" / "5-MINUTE CRAFT" kicker, keyword title. The Sunday Scout must add 2+ viral carousel and pin references here.

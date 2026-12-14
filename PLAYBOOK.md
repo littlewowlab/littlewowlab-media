@@ -1,4 +1,6 @@
-# Weekly run playbook
+# Weekly research and planning (Sundays)
+
+> Daily production and publishing now follow DAILY.md (owner's standing approval 2026-12-14). On Sundays the daily run first does steps 0-2 below; steps 3-7 are replaced by DAILY.md.
 
 Runs every Sunday morning (Asia/Jerusalem) for the coming Monday-Sunday. `<week>` = the ISO week of the coming Monday, e.g. `2026-W48`.
 
