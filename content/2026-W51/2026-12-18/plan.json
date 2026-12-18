@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-18",
+ "budget": {
+  "plan": "free",
+  "used_before": 14,
+  "left_before": 6,
+  "days_left": 14,
+  "today": 1,
+  "rule": "floor(6/14)=0, but last post 2026-12-16 (2 days ago) -> 1"
+ },
+ "posts": [
+  {
+   "id": "v8-poinsettia",
+   "type": "video",
+   "networks": [
+    "instagram"
+   ],
+   "formula": "A",
+   "reference": "facebook.com/reel/2034258323920079 (Formula A: payoff first, then how, trick again at the end)",
+   "project": "#7 Blooming Paper Flowers (free sampler), red poinsettia version for Christmas",
+   "media": "content/2026-W51/2026-12-18/v8-poinsettia-music.mp4",
+   "cover": "content/2026-W51/2026-12-18/v8-poinsettia-cover.jpg",
+   "source_clip": "brand/clips/poinsettia-flower.mp4 (Gemini video + 1 'Continue' extension, 20 s)",
+   "cut": "0.5-3.4 x1.0 (bloom, payoff first), 5.2-8.5 x1.6 (cut square), 9.2-14.6 x1.5 (star, centre, fold), 0.6-3.6 x1.0 (same opening shot blooms again = Formula A ending). Skipped 3.4-5.2 (zoom/dissolve glitch), 8.5-9.2, 14.6-20 (second flower: first flower changes size). v1 of the cut ended on the second bloom; reviewer FIX (size jump), re-cut.",
+   "reveal_s": 9.4,
+   "cuts_s": [
+    2.9,
+    4.96,
+    8.56
+   ],
+   "duration_s": 11.61,
+   "music": {
+    "track": "Christmas Village - Aaron Kenny",
+    "offset": 48.46
+   },
+   "hooks": [
+    "Fold it shut. Drop it in water. Watch",
+    "This flower opens by itself",
+    "Don't throw away your red paper scraps",
+    "For the next 'I'm bored' this break",
+    "Bet they gasp when it opens"
+   ],
+   "hook_choice": "Fold it shut. Drop it in water. Watch - command with withheld result, matches the opening shot (the trick first).",
+   "caption": "Fold it shut. Drop it in water. Watch 👀\n\nA paper poinsettia that opens all by itself, right in front of your kids:\n1. Fold a red paper square in half, in half again, then into a triangle. Cut a point across the wide end and unfold: an 8-point star. Glue a little yellow circle in the middle.\n2. Fold every petal in, toward the centre.\n3. Float it on a plate of water. The paper soaks it up and the petals slowly open 🌺\n\nPlain printer paper works too. Grown-ups: help little ones with the scissors.\n\nThe Blooming Paper Flowers template is free in our 3-project sampler: payhip.com/b/uJxGl. Print it on red paper for a poinsettia.\n\n#christmascrafts #kidscrafts #papercrafts #screenfreeactivities #craftsforkids\n\nVideo is an AI-generated example of the craft."
+  }
+ ]
+}
