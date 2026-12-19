@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-19",
+ "note": "Instagram and Facebook are disconnected in Metricool (yesterday's IG reel 474550702 failed: 'Instagram was disconnected'). Budget allows 1 network-post; next priority network is TikTok. Re-using the reviewed, never-published v8 poinsettia reel (PASS 2026-12-18) instead of spending Gemini quota.",
+ "posts": [
+  {
+   "id": "v8-poinsettia-tiktok",
+   "network": "tiktok",
+   "formula": "A (payoff first, then how, same bloom again at the end)",
+   "reference": "content/2026-W51/2026-12-18/plan.json",
+   "project": "#7 Blooming Paper Flowers as a red Christmas poinsettia",
+   "media": "https://raw.githubusercontent.com/littlewowlab/littlewowlab-media/main/content/2026-W51/2026-12-18/v8-poinsettia-music.mp4",
+   "time": "2026-12-19T18:00:00+02:00",
+   "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": "Fold it shut. Drop it in water. Watch 👀", "isAigc": true, "autoAddMusic": false},
+   "caption": "Fold it shut. Drop it in water. Watch 👀\n\nA paper poinsettia that opens all by itself, right in front of your kids:\n1. Fold a red paper square in half, in half again, then into a triangle. Cut a point across the wide end and unfold: an 8-point star. Glue a little yellow circle in the middle.\n2. Fold every petal in, toward the centre.\n3. Float it on a plate of water. The paper soaks it up and the petals slowly open 🌺\n\nPlain printer paper works too. Grown-ups: help little ones with the scissors.\n\nThe Blooming Paper Flowers template is free in our 3-project sampler: payhip.com/b/uJxGl. Print it on red paper for a poinsettia.\n\n#christmascrafts #kidscrafts #papercrafts #screenfreeactivities #craftsforkids\n\nVideo is an AI-generated example of the craft."
+  }
+ ]
+}
