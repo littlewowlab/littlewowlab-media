@@ -1,16 +1,16 @@
 # Brief 2026-W52 (Dec 21-27)
 Inputs: research/2026-12-21.md, reports/2026-W51.md. Budget: 15 of 20 used on Dec 21, 5 left to Dec 31 (4 left after today's post): one network-post every 2 days.
-Instagram and Facebook are disconnected: posts go to TikTok, except Mon 21: the poinsettia reel is already on TikTok (Dec 19), so it goes to YouTube. When IG is back, IG takes the next slot (poinsettia reel v8 first, only before Dec 25).
+Instagram and Facebook were reconnected on Dec 21 (evening). Wed 23 (lantern) goes to INSTAGRAM.
 Formulas A/B/C only. A paper-chain video is a Scout suggestion that needs the owner's OK: not planned.
 
 | Day | Plan | Goal |
 |---|---|---|
 | Mon 21 | Poinsettia reel v8 to YouTube (PC went offline before the lantern video was finished) | reach |
 | Tue 22 | rest (budget) | |
-| Wed 23 | VIDEO #15 Glowing Lantern, formula B, "Wait for the lights to go out": READY and reviewed in 2026-12-23/ (made Dec 21). Only publish it: TikTok, or IG if back | reach |
+| Wed 23 | VIDEO #15 Glowing Lantern, formula B, "Wait for the lights to go out": READY and reviewed in 2026-12-23/ (made Dec 21). Only publish it, to Instagram | reach |
 | Thu 24 | rest | |
 | Fri 25 | rest | |
-| Sat 26 | CAROUSEL #21 Wall Marble Run, "Keep the wrapping paper tubes" (only if IG is back; keep the marble choking warning). Otherwise save the post | save |
+| Sat 26 | CAROUSEL #21 Wall Marble Run, "Keep the wrapping paper tubes" (Instagram; keep the marble choking warning). Otherwise save the post | save |
 | Sun 27 | plan W53. Best slot Dec 27-30: VIDEO #22 Fortune Teller, formula A, "Ask it about 2027" | sampler |
 
 Avoid: no new #7 content until Dec 28 (re-using the v8 reel on a network that hasn't had it is OK), #14 and Santa bookmark until Dec 24, #5 Paper Helicopters (Gemini can't fold it: see 2026-12-21/log.md).

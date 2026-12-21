@@ -21,3 +21,5 @@
 - Review: caption FIX, then PASS; video and cover PASS (2026-12-23/review.md).
 - DEC 23 RUN: do not make a new video. Check IG in getBrandSettings, then publish the caption and flags in 2026-12-23/plan.json (IG if back, otherwise TikTok) and write scheduled.json and log.md there.
 - Instagram and Facebook are STILL disconnected in Metricool (checked 11:44 Israel).
+- Update 18:06: the owner reconnected Facebook (Page 1589427024243524) and Instagram (@thelittlewowlab); confirmed in getBrandSettings. This replaces the "still disconnected" lines above. DEC 23 RUN: publish the lantern to Instagram as a REEL with the cover, isAiGenerated true, no audioConfiguration.
+- The poinsettia Short (477995584) was publishing at 18:06.
