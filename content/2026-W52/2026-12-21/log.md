@@ -13,3 +13,11 @@
 - Sunday steps done: research/2026-12-21.md (scout), reports/2026-W51.md (analyst), content/2026-W52/brief.md (strategist part written by the daily run, not a separate agent). The scout found 2 carousel references but only 1 decent pin reference; not added to viral-formulas.
 - No carousel or pins: budget allows 1 network-post.
 - Metricool: old draft "AUDIO TEST DRAFT" (466578060) not touched.
+
+## Second run, Dec 21 (scheduled 08:40 UTC, fired 09:44 UTC)
+- No new post: today's slot was already used by the first run (YouTube Short 477995584, still pending for 18:00). Budget unchanged: 16 of 20 after tonight, 4 left.
+- PC and Downloads folder back online. The Gemini "Continue" for #15 Glowing Lantern had finished: downloaded as gemini_generated_video_0ee7cafb.mp4 -> brand/clips/glowing-lantern.mp4. No new Gemini quota used.
+- Wednesday's video is finished and stored in ../2026-12-23/ (NOT scheduled): v9-lantern-music.mp4, 12.0 s, formula B, uWu Victory offset 77.09, reveal 8.1 s. Gemini never darkened the room, so the lights-off ending is an edit made with the new tools/lights_off.py.
+- Review: caption FIX, then PASS; video and cover PASS (2026-12-23/review.md).
+- DEC 23 RUN: do not make a new video. Check IG in getBrandSettings, then publish the caption and flags in 2026-12-23/plan.json (IG if back, otherwise TikTok) and write scheduled.json and log.md there.
+- Instagram and Facebook are STILL disconnected in Metricool (checked 11:44 Israel).

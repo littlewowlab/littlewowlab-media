@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-23",
+ "status": "ready, not scheduled: made on 2026-12-21, to be published by the Dec 23 run (DAILY.md step 7)",
+ "posts": [
+  {
+   "id": "v9-lantern",
+   "type": "video",
+   "networks": [
+    "tiktok (or instagram if it is reconnected)"
+   ],
+   "formula": "B",
+   "reference": "facebook.com/reel/2235265873741086 (Formula B: watch it come together, full reveal in the last 3 s, no text)",
+   "project": "#15 Glowing Lantern (photo p15)",
+   "media": "content/2026-W52/2026-12-23/v9-lantern-music.mp4",
+   "cover": "content/2026-W52/2026-12-23/v9-lantern-cover.jpg",
+   "source_clip": "brand/clips/glowing-lantern.mp4 (Gemini video + 1 Continue, 20 s)",
+   "cut": "0.3-2.2 x1.0, 8.4-9.2 x1.2, 10.3-11.2 x1.2, 12.66-14.5 x1.2, 14.7-17.75 x1.25, then 4.7 s ending. Skipped 2.2-8.4 (squares/stars change shape), 11.2-12.66 (paper seam vanishes).",
+   "lights_off": "Gemini did not darken the room. The lights-off ending is an edit of the clip's own last seconds: tools/lights_off.py --src 17.75 --box 215,430,510,880 --rim 625",
+   "reveal_s": 8.1,
+   "cuts_s": [
+    1.9,
+    2.57,
+    3.32,
+    4.85
+   ],
+   "duration_s": 12.03,
+   "music": {
+    "track": "uWu Victory - Rod Kim",
+    "offset": 77.09
+   },
+   "hook_choice": "Wait for the lights to go out",
+   "caption": "Wait for the lights to go out ✨\n\nA paper lantern that turns into a little night sky:\n1. Cut 8-10 star-shaped holes all over a sheet of dark paper, leaving one short edge clear for glue. (Pinch a small fold, snip half a star on it, open it up. The paper star comes right out.)\n2. Cut tissue paper stars a little bigger than the holes and glue one over each. Mix the colours.\n3. Roll it into a tube, overlap the clear edge and glue it. Hold it until it sticks.\n4. Drop in a battery tea light. Lights off!\n\nBattery light only, never a real candle: it's paper. Grown-ups: use a tea light with a screwed-shut battery cover, keep it away from little ones, and help with the scissors.\n\nThe printable Glowing Lantern template is in Make It WOW!, 30 screen-free projects for kids 5–10 (link in bio). Code WOWFAMILY = 30% off.\n\nWhich colour would you put in first?\n\n#kidscrafts #papercrafts #winterbreak #screenfreeactivities #craftsforkids\n\nVideo is an AI-generated example of the craft.",
+   "tiktok_title": "Wait for the lights to go out ✨",
+   "flags": {
+    "tiktokData": {
+     "isAigc": true,
+     "autoAddMusic": false
+    },
+    "instagramData": {
+     "type": "REEL",
+     "isAiGenerated": true
+    }
+   }
+  }
+ ]
+}

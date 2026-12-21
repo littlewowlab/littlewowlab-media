@@ -7,7 +7,7 @@ Formulas A/B/C only. A paper-chain video is a Scout suggestion that needs the ow
 |---|---|---|
 | Mon 21 | Poinsettia reel v8 to YouTube (PC went offline before the lantern video was finished) | reach |
 | Tue 22 | rest (budget) | |
-| Wed 23 | VIDEO #15 Glowing Lantern, formula B, "Wait for the lights to go out": finish the Gemini chat "Making Paper Lantern" (see 2026-12-21/log.md). Battery light only, never a candle. TikTok, or IG if back. Backup: #18 Coupon Book, "Need a gift by tonight?" | reach |
+| Wed 23 | VIDEO #15 Glowing Lantern, formula B, "Wait for the lights to go out": READY and reviewed in 2026-12-23/ (made Dec 21). Only publish it: TikTok, or IG if back | reach |
 | Thu 24 | rest | |
 | Fri 25 | rest | |
 | Sat 26 | CAROUSEL #21 Wall Marble Run, "Keep the wrapping paper tubes" (only if IG is back; keep the marble choking warning). Otherwise save the post | save |

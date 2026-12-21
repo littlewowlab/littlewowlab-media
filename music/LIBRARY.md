@@ -10,8 +10,8 @@ Bake music with `tools/music.py` only. Never use chart songs or anything not in 
 |---|---|---|---|---|---|
 | Demented 90s Cartoon Theme - Rod Kim.mp3 | Demented 90s Cartoon Theme | Rod Kim | silly, bright, 112 bpm | monsters, puppets, funny reveals | v7 monster bookmark (offset 17.27) |
 | Jingle Bells - The Westerlies.mp3 | Jingle Bells | The Westerlies | holiday, bright | Christmas crafts (until Dec 31) | v6 santa bookmark (offset 102.54) |
-| Christmas Village - Aaron Kenny.mp3 | Christmas Village | Aaron Kenny | holiday, happy | Christmas crafts | |
-| uWu Victory - Rod Kim.mp3 | uWu Victory | Rod Kim | happy, playful | cute makes, butterflies, flowers | |
+| Christmas Village - Aaron Kenny.mp3 | Christmas Village | Aaron Kenny | holiday, happy | Christmas crafts | v8 poinsettia (offset 48.46) |
+| uWu Victory - Rod Kim.mp3 | uWu Victory | Rod Kim | happy, playful | cute makes, butterflies, flowers | v9 glowing lantern (offset 77.09) |
 | Jumpy Pants - Freedom Trail Studio.mp3 | Jumpy Pants | Freedom Trail Studio | bright, bouncy | jumping/flying crafts: rockets, helicopters | |
 | Birthday Party (feat. Jasmine Mangos) - half.cool.mp3 | Birthday Party | half.cool | funky, party | cards, gifts, coupon book | |
 
