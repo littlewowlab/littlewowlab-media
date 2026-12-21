@@ -23,3 +23,5 @@
 - Instagram and Facebook are STILL disconnected in Metricool (checked 11:44 Israel).
 - Update 18:06: the owner reconnected Facebook (Page 1589427024243524) and Instagram (@thelittlewowlab); confirmed in getBrandSettings. This replaces the "still disconnected" lines above. DEC 23 RUN: publish the lantern to Instagram as a REEL with the cover, isAiGenerated true, no audioConfiguration.
 - The poinsettia Short (477995584) was publishing at 18:06.
+- The owner said yes in chat to the poinsettia reel on Instagram: scheduled Tue Dec 22 19:00 Israel (Metricool 478831114, REEL, AI flag on, cover, no API audio; same reviewed video and caption as the YouTube post). Budget: 17 of 20 after it, 3 left including Wednesday's lantern.
+- DEC 22 RUN: post nothing new. DEC 23 RUN: publish the lantern even though the 2-day rule isn't met.

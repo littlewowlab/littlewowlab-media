@@ -6,8 +6,8 @@ Formulas A/B/C only. A paper-chain video is a Scout suggestion that needs the ow
 | Day | Plan | Goal |
 |---|---|---|
 | Mon 21 | Poinsettia reel v8 to YouTube (PC went offline before the lantern video was finished) | reach |
-| Tue 22 | rest (budget) | |
-| Wed 23 | VIDEO #15 Glowing Lantern, formula B, "Wait for the lights to go out": READY and reviewed in 2026-12-23/ (made Dec 21). Only publish it, to Instagram | reach |
+| Tue 22 | Poinsettia reel v8 to Instagram 19:00: ALREADY SCHEDULED (Metricool 478831114, owner said yes on Dec 21). Create nothing else | reach |
+| Wed 23 | VIDEO #15 Glowing Lantern, formula B, "Wait for the lights to go out": READY and reviewed in 2026-12-23/ (made Dec 21). Only publish it, to Instagram. Publish it even though the last post is only 1 day old: the owner was told it goes out Wed | reach |
 | Thu 24 | rest | |
 | Fri 25 | rest | |
 | Sat 26 | CAROUSEL #21 Wall Marble Run, "Keep the wrapping paper tubes" (Instagram; keep the marble choking warning). Otherwise save the post | save |
