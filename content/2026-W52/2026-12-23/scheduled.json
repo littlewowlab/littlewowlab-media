@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-23",
+ "blogId": "8034858",
+ "posts": [
+  {
+   "id": "v9-lantern-ig",
+   "metricool_id": 482076170,
+   "uuid": "-6085539153984206627",
+   "date": "2026-12-23T19:00:00+02:00",
+   "networks": ["instagram"],
+   "type": "REEL",
+   "isAiGenerated": true,
+   "cover": "v9-lantern-cover.jpg",
+   "status": "pending"
+  }
+ ]
+}

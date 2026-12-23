@@ -1,12 +1,12 @@
 {
  "date": "2026-12-23",
- "status": "ready, not scheduled: made on 2026-12-21, to be published by the Dec 23 run (DAILY.md step 7)",
+ "status": "scheduled 2026-12-23 19:00 Israel to Instagram (Metricool 482076170)",
  "posts": [
   {
    "id": "v9-lantern",
    "type": "video",
    "networks": [
-    "tiktok (or instagram if it is reconnected)"
+    "instagram"
    ],
    "formula": "B",
    "reference": "facebook.com/reel/2235265873741086 (Formula B: watch it come together, full reveal in the last 3 s, no text)",
