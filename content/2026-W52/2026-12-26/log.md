@@ -1,0 +1,11 @@
+# 2026-12-26 log
+- Run scheduled 08:40 UTC, fired 14:40 UTC. Saturday: no PLAYBOOK Sunday steps. Followed brief.md: "Sat 26: CAROUSEL #21 Wall Marble Run (Instagram)".
+- Scheduled: Instagram carousel (8 slides), #21 Wall Marble Run, today 19:00 Israel, Metricool 486854938 (uuid -1914689000463511628), PENDING. isAiGenerated true, AI line last in the caption. Same 19:00 slot as earlier IG posts (getBestTimeToPostByNetwork gave all zeros on Dec 23).
+- Formula: "Save this" full-tutorial carousel (viral-formulas-2026-12-13.md); reference Lemon8 @daniaestefanyyy wall ball run (research/2026-12-21.md section 5) + troubleshooting slide from @thecozylilcrafts.
+- Hook changed from the brief's "Keep the wrapping paper tubes" to "Don't throw out the cardboard tubes": the only photo (p21) shows toilet-roll tubes and paper tracks, not wrapping-paper tubes. 5 hooks in plan.json.
+- Step images: no new Gemini images (PC offline). Close-up crops of p21 saved as brand/photos/p21-tape, -channel, -tube, -goal.
+- Review: independent reviewer FIX (step instructions would not make a working run: V-fold, tube on the HIGH end of the next track), fixes applied word for word + optional ping-pong-ball swap; re-review PASS (review.md). Marble choking warning on slide 7 and in the caption.
+- Budget Dec (free, 20): 18 published + 1 pending today = 19. 1 left for Dec 27-31: the #22 Fortune Teller video (formula A), needs the PC + Gemini.
+- PC offline: get_device_info did not answer within 85 s (14:4x UTC). No video, no music, no Gemini quota used. Not needed today.
+- No pins (budget). Metricool draft "AUDIO TEST DRAFT" (466578060) not touched.
+- DEC 27 RUN (Sunday): PLAYBOOK scout/analyst/strategist + plan W53, then the fortune-teller video if the PC is online (last December post). January resets the free budget to 20.
