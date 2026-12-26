@@ -1,0 +1,95 @@
+{
+ "week": "2026-W52",
+ "date": "2026-12-26",
+ "hooks": [
+  "Don't throw out the cardboard tubes (chosen: a command with a withheld result, timely after Christmas unwrapping, and the photo really shows cardboard tubes)",
+  "Keep the wrapping paper tubes (brief's hook; dropped: the photo shows short toilet-roll tubes and paper tracks, not wrapping paper tubes, so slide 1 would not match)",
+  "A marble run on your wall in 10 minutes",
+  "Bet the marble doesn't make it to the goal",
+  "For the first 'I'm bored' of winter break"
+ ],
+ "posts": [
+  {
+   "id": "c1-marble",
+   "kind": "carousel",
+   "networks": [
+    "instagram"
+   ],
+   "formula": "Carousel: 'Save this' full tutorial (research/viral-formulas-2026-12-13.md, Carousels and pins)",
+   "reference": "Lemon8 @daniaestefanyyy paper-roll wall ball run, 7 images, 2,118 saved (research/2026-12-21.md section 5, carousel 2); troubleshooting slide from carousel 1 (@thecozylilcrafts)",
+   "project": "#21 Wall Marble Run (photo p21 and crops p21-tape, p21-channel, p21-tube, p21-goal)",
+   "slides": [
+    {
+     "type": "hook",
+     "photo": "p21",
+     "pos": "62% 50%",
+     "text": "Don't throw out the cardboard tubes",
+     "sub": "Build a marble run on your wall in 10 minutes"
+    },
+    {
+     "type": "tip",
+     "title": "You need",
+     "color": 2,
+     "lines": [
+      "Coloured paper or thin card",
+      "3-4 cardboard tubes",
+      "Painter's tape (gentle on walls)",
+      "A marble, or a ping-pong ball for little ones",
+      "A small box for the goal"
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "p21-channel",
+     "num": 1,
+     "color": 2,
+     "title": "Fold the tracks",
+     "caption": "Fold a long strip in half lengthwise. Tape one half flat to the wall and let the other half tilt out, so it makes a V the marble rolls in."
+    },
+    {
+     "type": "photo",
+     "photo": "p21-tape",
+     "num": 2,
+     "color": 3,
+     "title": "Tape it high, on a slope",
+     "caption": "Start near the top of the wall. Tape the flat half down at both ends, one end a bit lower."
+    },
+    {
+     "type": "photo",
+     "photo": "p21-tube",
+     "num": 3,
+     "color": 1,
+     "title": "Catch it with a tube",
+     "caption": "Start the next track just under the end of the one above. Tape a tube on its high end, sticking out past the drop: it catches the marble and the slope sends it back."
+    },
+    {
+     "type": "photo",
+     "photo": "p21-goal",
+     "num": 4,
+     "color": 5,
+     "title": "Zigzag down to the goal",
+     "caption": "Each track slopes the other way. Put a little box under the last one. Drop the marble in!"
+    },
+    {
+     "type": "tip",
+     "title": "If it goes wrong",
+     "color": 4,
+     "lines": [
+      "Flies off a turn? Add a tube there.",
+      "Gets stuck? Make the slope steeper.",
+      "Marbles are a choking hazard: not for under-3s. Use a ping-pong ball with little ones."
+     ]
+    },
+    {
+     "type": "cta",
+     "photo": "p21",
+     "pos": "62% 40%",
+     "title": "29 more WOW projects",
+     "sub": "Make It WOW! Link in bio",
+     "color": 2
+    }
+   ],
+   "caption": "Save the cardboard tubes from Christmas 📦 They're half a marble run.\n\nTape it to the wall in 10 minutes:\n1. Fold long paper strips in half lengthwise. Tape one half flat to the wall and let the other half tilt out into a V.\n2. Tape the first track high on the wall, on a gentle slope (tape at the ends only).\n3. Zigzag the next tracks down, each sloping the other way. Start each one just under the drop, with a tube on its high end to catch the marble. A little box at the bottom is the goal. Drop the marble in!\n\nFlies off? Add a tube at that turn. Stuck? Make the slope steeper. Use painter's tape: it's kinder to the wall.\n\nMarbles are a choking hazard: not for under-3s. With little ones, use a ping-pong ball and stay close.\n\nThe Wall Marble Run is one of 30 screen-free projects in Make It WOW!, for kids 5–10 (link in bio). Code WOWFAMILY = 30% off.\n\nSave this for the next 'I'm bored' 👇 How many tracks can your kids fit on one wall?\n\n#kidscrafts #marblerun #winterbreak #screenfreeactivities #cardboardcrafts #craftsforkids\n\nImages are AI-generated examples of the craft."
+  }
+ ]
+}
