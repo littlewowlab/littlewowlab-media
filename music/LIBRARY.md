@@ -13,6 +13,6 @@ Bake music with `tools/music.py` only. Never use chart songs or anything not in 
 | Christmas Village - Aaron Kenny.mp3 | Christmas Village | Aaron Kenny | holiday, happy | Christmas crafts | v8 poinsettia (offset 48.46) |
 | uWu Victory - Rod Kim.mp3 | uWu Victory | Rod Kim | happy, playful | cute makes, butterflies, flowers | v9 glowing lantern (offset 77.09) |
 | Jumpy Pants - Freedom Trail Studio.mp3 | Jumpy Pants | Freedom Trail Studio | bright, bouncy | jumping/flying crafts: rockets, helicopters | |
-| Birthday Party (feat. Jasmine Mangos) - half.cool.mp3 | Birthday Party | half.cool | funky, party | cards, gifts, coupon book | |
+| Birthday Party (feat. Jasmine Mangos) - half.cool.mp3 | Birthday Party | half.cool | funky, party | cards, gifts, coupon book | v10 fortune teller (offset 132.76) |
 
 Rotate: never the same track two videos in a row; log the track in each video's notes.

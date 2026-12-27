@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-28",
+ "run": "Dec 27 (Sunday) run, fired Dec 28 01:24 Israel",
+ "budget": {
+  "plan": "free",
+  "used_before": 19,
+  "left_before": 1,
+  "days_left": 4,
+  "today": 1,
+  "rule": "floor(1/4)=0, but last post Dec 26 (2 days ago) -> 1"
+ },
+ "posts": [
+  {
+   "id": "v10-fortune-teller",
+   "type": "video",
+   "networks": [
+    "instagram"
+   ],
+   "formula": "A",
+   "reference": "facebook.com/reel/2034258323920079 (Formula A: payoff first, then how, trick again at the end)",
+   "project": "#22 Family Fortune Teller (free sampler)",
+   "media": "content/2026-W53/2026-12-28/v10-fortune-teller-music.mp4",
+   "cover": "content/2026-W53/2026-12-28/v10-fortune-teller-cover.jpg",
+   "source_clip": "brand/clips/fortune-teller.mp4 (Gemini video + 1 'Continue', 20 s, chat 'Paper Fortune Teller' gemini.google.com/app/36a174b7a15c0037)",
+   "cut": "1.8-6.0 x1.15 (finished one snaps open and shut, payoff first), 11.0-14.3 x1.4 close-up crop 450x800@135,40 (corner folds), 14.3-17.4 x1.1 same crop (pinched into shape, opens), 2.3-5.0 x1.0 (opening shot again = formula A ending). Skipped 0-1.8 (static), 6.0-11.0 (hand jump at 6.3, sheet vanishes/reappears at 10.8), 12.0-12.3 bottom sheet ghosting (outside the crop), 17.9+ (white one teleports). The crop also hides the spare sheet at the bottom so the folded sheet is never duplicated.",
+   "reveal_s": 8.0,
+   "cuts_s": [
+    3.65,
+    6.01,
+    8.83
+   ],
+   "duration_s": 11.57,
+   "music": {
+    "track": "Birthday Party (feat. Jasmine Mangos) - half.cool",
+    "offset": 132.76
+   },
+   "hooks": [
+    "Ask it what 2027 brings",
+    "One sheet of paper. Endless predictions.",
+    "Pick a colour. Pick a number.",
+    "The game every grown-up remembers",
+    "Bet they ask it 20 questions tonight"
+   ],
+   "hook_choice": "Ask it what 2027 brings (New Year tie-in, a question kids want answered)",
+   "on_screen_text": "none in the video (formula A reference has none besides material labels); hook on the cover",
+   "caption": "Your family's 2027 predictions, folded from one sheet of paper 🔮\n\n1. Fold a corner of printer paper down to the opposite edge, cut off the strip and open it: a square. Fold all four corners into the centre. Flip it over and fold the four new corners into the centre again.\n2. Colour the four squares on one side. Flip it: write a number on each of the 8 triangles, then lift each triangle and write a 2027 fortune underneath (\"You'll learn a new trick\", \"Pizza night is coming\").\n3. Fold it in half both ways, push your thumbs and pointer fingers into the four pockets under the coloured squares and pinch it into shape.\n\nTo play: pick a colour and spell it while it opens and closes, pick a number and count it out, then pick one more number and lift that flap 👀\n\nThe printable Family Fortune Teller is free in our 3-project sampler (link in bio): https://payhip.com/b/uJxGl\n\nWhat would your kids hide under the flaps?\n\n#newyearcrafts #kidscrafts #papercrafts #winterbreak #screenfreeactivities #craftsforkids\n\nVideo is an AI-generated example of the craft.",
+   "flags": {
+    "instagramData": {
+     "type": "REEL",
+     "isAiGenerated": true
+    }
+   }
+  }
+ ]
+}
