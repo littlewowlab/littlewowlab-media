@@ -1,0 +1,12 @@
+# 2026-12-28 log
+- This is the Sunday Dec 27 run (scheduled 08:40 UTC Dec 27, fired 23:24 UTC = Dec 28 01:24 Israel). The Dec 27 evening slot had passed, so today's post goes out Mon Dec 28. TODAY'S SLOT IS USED: if the Dec 28 run starts later today, make no new post.
+- Sunday PLAYBOOK steps: scout -> research/2026-12-27.md (separate agent), analyst -> reports/2026-W52.md (separate agent), strategist -> content/2026-W53/brief.md (written by the daily run, not a separate agent).
+- Scheduled: Instagram REEL, v10 Family Fortune Teller (formula A, project #22, free sampler), Mon Dec 28 19:00 Israel, Metricool 489021444 (uuid 3831535546862816292), PENDING. Cover set, isAiGenerated true, no audioConfiguration, AI line last in the caption. getBestTimeToPostByNetwork (instagram) all zeros again: kept 19:00.
+- Video: Gemini (owner's Chrome, Pro) 1 video + 1 "Continue" = brand/clips/fortune-teller.mp4 (20 s), chat "Paper Fortune Teller" gemini.google.com/app/36a174b7a15c0037. Gemini quota used today: 1 video + 1 extension. Cut 11.57 s (see plan.json); the fold section is a close-up crop that hides the spare sheet Gemini duplicated and a ghosting frame.
+- Music: Birthday Party (feat. Jasmine Mangos) - half.cool, offset 132.76, hit on the reveal at 8.0 s (waveform checked: loud section starts on the reveal, no dead air). First use of this track.
+- Review: independent reviewer FIX on the caption (line 1 copied the hook, link without https, folding steps incomplete); replacement applied word for word; re-review PASS. Video and cover PASS first time (review.md).
+- Budget Dec (free, 20): 19 published (Dec 14: 10, Dec 15: 2, Dec 16: 2, Dec 19: 1, Dec 21: 1, Dec 22: 1, Dec 23: 1, Dec 26: 1; Dec 18 IG failed) + today 1 pending = 20. DECEMBER BUDGET USED UP: post nothing Dec 29-31. January resets to 20.
+- Dec 26 marble-run carousel published: https://www.instagram.com/p/Dha25_qJQ5x/
+- No carousel or pins (budget). Metricool draft "AUDIO TEST DRAFT" (466578060) not touched.
+- DEC 29-31 RUNS: publish nothing. If the PC is online, make the #12 Straw Rockets video (formula A, "3, 2, 1... launch 2027"), review it, do NOT publish (brief.md). JAN 1: rockets to Instagram if made and PASSED, else the fortune teller to TikTok.
+- Analyst asks the owner to check in YouTube Studio whether the Dec 21 spike (1,293 channel views) came from the poinsettia Short.
