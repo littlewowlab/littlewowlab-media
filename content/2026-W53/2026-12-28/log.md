@@ -10,3 +10,4 @@
 - No carousel or pins (budget). Metricool draft "AUDIO TEST DRAFT" (466578060) not touched.
 - DEC 29-31 RUNS: publish nothing. If the PC is online, make the #12 Straw Rockets video (formula A, "3, 2, 1... launch 2027"), review it, do NOT publish (brief.md). JAN 1: rockets to Instagram if made and PASSED, else the fortune teller to TikTok.
 - Analyst asks the owner to check in YouTube Studio whether the Dec 21 spike (1,293 channel views) came from the poinsettia Short.
+- Dec 28 10:40 scheduled run: today's slot was already used by the overnight run (Metricool check: 489021444 Instagram REEL still PENDING for 19:00). December budget 20/20, Gemini quota for today already spent. Made and posted nothing new.
