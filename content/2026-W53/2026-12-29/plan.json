@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-29",
+ "status": "MADE, NOT SCHEDULED (December budget 20/20 used). Brief: publish to Instagram Fri Jan 1 if review PASS.",
+ "budget": {
+  "plan": "free",
+  "used_dec": 20,
+  "left_dec": 0,
+  "today": 0
+ },
+ "posts": [
+  {
+   "id": "v11-straw-rocket",
+   "type": "video",
+   "networks": [
+    "instagram"
+   ],
+   "publish_on": "2027-01-01 19:00 Asia/Jerusalem (Jan 1 run decides)",
+   "formula": "A",
+   "reference": "research/viral-formulas-2026-12-13.md Formula A (payoff first, then how, trick again at the end); New Year countdown angle research/2026-12-27.md item 5",
+   "project": "#12 Straw Rockets (shop project, not in sampler)",
+   "media": "content/2026-W53/2026-12-29/v11-straw-rocket-music.mp4",
+   "cover": "content/2026-W53/2026-12-29/v11-straw-rocket-cover.jpg",
+   "source_clip": "brand/clips/straw-rocket-v2.mp4 (Gemini video + 1 'Continue', 20 s, chat 'Paper Rocket Crafting' gemini.google.com/app/a0dd827be1a5a511)",
+   "cut": "16.8-17.9 x1.0 crop 552x980@84,300 (red rocket launches off the straw; crop hides the top-row collection where Gemini removed the orange rocket), 1.5-2.9 x0.85 (roll on a pencil), 3.3-5.4 x0.9 (shape nose and fins), 5.5-7.0 x1.0 (finished blue rocket on the pencil), 16.8-17.5 x1.0 + 17.5-17.95 x0.6 same crop (red launch again, slow-mo; ends before the straw bends = formula A ending, loops to frame 0). Re-review fixes: both red segments start at 16.8 (straw stub beside the nose at 16.5-16.7), text wrapped to two lines inside x 0.10-0.82. Earlier review fixes: blue launch (source 10.0-11.65) removed, pencil-to-straw morph removed, bent-straw loop frame removed.",
+   "reveal_s": 7.5,
+   "cuts_s": [
+    1.1,
+    2.75,
+    5.08,
+    6.58
+   ],
+   "duration_s": 8.03,
+   "music": {
+    "track": "Jumpy Pants - Freedom Trail Studio",
+    "offset": 22.92
+   },
+   "hooks": [
+    "3, 2, 1... launch 2027",
+    "One breath. Liftoff.",
+    "Bet it clears the sofa",
+    "The New Year's countdown kids can hold",
+    "Don't throw away the bendy straws"
+   ],
+   "hook_choice": "3, 2, 1... launch 2027 (countdown tie-in for Jan 1, launch in the first second)",
+   "on_screen_text": "middle band (y 0.58, x 0.10-0.82): '3, 2, 1... launch / 2027!' 0-1.1 s, 'Roll' 1.1-2.75, 'Tape' 2.75-5.08, 'Pop it on a / straw' 5.08-6.58, 'Save for a / snow day' 6.58-8.03",
+   "caption": "Launch 2027 with a rocket your kids fly with one breath 🚀\n\n1. Roll a 4 x 5 in (10 x 12 cm) piece of paper around a pencil, not too tight, and tape the seam. Twist the top into a point and tape it shut so no air gets out.\n2. Tape on three paper fins. Slide out the pencil.\n3. Slip the rocket over a straw, aim at the ceiling and blow hard. 3, 2, 1...\n\nDon't aim at people or pets. Grown-ups: help little ones with the scissors.\n\nStraw Rockets is one of 30 screen-free projects in Make It WOW!, for kids 5–10 (link in bio). Code WOWFAMILY = 30% off.\n\nSave this for the next snow day 👇\n\n#newyearcrafts #kidscrafts #strawrockets #winterbreak #screenfreeactivities #craftsforkids\n\nVideo is an AI-generated example of the craft.",
+   "flags": {
+    "instagramData": {
+     "type": "REEL",
+     "isAiGenerated": true
+    },
+    "no_audioConfiguration": true
+   },
+   "cover_frame": "source 5.8 s, blue rocket on the pencil (no straw), title y 0.62"
+  }
+ ]
+}
